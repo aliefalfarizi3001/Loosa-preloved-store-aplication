@@ -1,0 +1,1 @@
+# Loosa-preloved-store-aplication
